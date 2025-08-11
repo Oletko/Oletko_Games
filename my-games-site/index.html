@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini Arcade — gry</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Mini Arcade</h1>
+  </header>
+
+  <main>
+    <div id="menu">
+      <button id="btn-snake">Graj w Snake</button>
+      <!-- tu później dodasz kolejne przyciski do innych gier -->
+    </div>
+
+    <div id="game-screen" class="hidden">
+      <div class="game-header">
+        <button id="btn-back">← Powrót</button>
+        <span id="score">Wynik: 0</span>
+      </div>
+      <canvas id="gameCanvas" width="400" height="400" tabindex="0"></canvas>
+    </div>
+  </main>
+
+  <script src="js/games/snake.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
